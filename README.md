@@ -45,11 +45,11 @@ feito: por RSS, sem IA
 ---
 # Manchete
 
-Texto da manchete. [Veículo](https://...)
+Texto da manchete. ([Veículo](https://...))
 
 ## Política
 
-- **Título.** Resumo. [Veículo](https://...)
+- **Título.** Resumo. ([Veículo](https://...))
 
 <!-- fim -->
 ```

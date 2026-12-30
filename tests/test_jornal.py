@@ -107,6 +107,8 @@ class Publicar(unittest.TestCase):
         self.assertRegex(u, r"\A---\ntipo: jornal\ndata: \d{4}-\d\d-\d\d\nfeito: .*\n---\n# Manchete")
         self.assertTrue(u.endswith(J.FIM + "\n"))
         self.assertNotIn("outro", u)
+        self.assertIn("Texto. ([A](https://a.exemplo/1))\n", u)
+        self.assertEqual(J.vestir(u, "2026-12-30", "x").count("(["), 1, "parênteses em dobro")
 
     def test_recusa_edicao_torta(self):
         for ruim, motivo in ((self.BOA.replace("## Ciência", "## Astros"), "Ciência"), (self.BOA + "# Outra\n", "manchete"),

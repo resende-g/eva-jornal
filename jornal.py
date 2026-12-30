@@ -248,6 +248,8 @@ def vestir(corpo, dia, feito):
     """Põe o cabeçalho e a marca do fim. O corpo é só o Markdown."""
     corpo = re.sub(r"\A---\n.*?\n---\n", "", corpo.replace("\r\n", "\n").lstrip("\ufeff\n "), flags=re.S)
     corpo = corpo.replace(FIM, "").strip()
+    # no Kindle o link vira só o nome do veículo: entre parênteses, ele não se confunde com o texto
+    corpo = re.sub(r"(?m) (\[[^\]\n]+\]\(https?://[^)\s]+\)(?:, \[[^\]\n]+\]\(https?://[^)\s]+\))*)\.?$", r" (\1)", corpo)
     return f"---\ntipo: jornal\ndata: {dia}\nfeito: {feito}\n---\n{corpo}\n\n{FIM}\n"
 
 
