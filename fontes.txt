@@ -1,0 +1,24 @@
+# De onde sai o jornal. Uma fonte por linha: seção | nome | endereço do RSS | o que pular no link (opcional)
+# A ordem das seções é a do jornal. Para trocar uma fonte, mude a linha.
+
+Política | Agência Brasil | https://agenciabrasil.ebc.com.br/rss/politica/feed.xml
+Política | g1 | https://g1.globo.com/rss/g1/politica/ | /blog/ /video/ /playlist/
+Política | Folha | https://feeds.folha.uol.com.br/poder/rss091.xml | /colunas/ /blogs/ /opiniao/
+Política | Agência Senado | https://www12.senado.leg.br/noticias/rss | /audios/ /videos/
+Política | Agência Câmara | https://www.camara.leg.br/noticias/rss/ultimas-noticias | /tv/ /radio/
+Política | BBC Brasil | https://feeds.bbci.co.uk/portuguese/rss.xml | /videos/
+
+Direito | ConJur | https://conjur.com.br/feed/
+Direito | JOTA | https://www.jota.info/feed | /opiniao-e-analise/ /patrocinado
+Direito | STJ | https://res.stj.jus.br/hrestp-c-portalp/RSS.xml
+Direito | Agência Brasil | https://agenciabrasil.ebc.com.br/rss/justica/feed.xml
+
+Tecnologia | Tecnoblog | https://tecnoblog.net/feed/ | /achados/ /guias/ /responde/
+Tecnologia | Folha | https://feeds.folha.uol.com.br/tec/rss091.xml | /colunas/ /blogs/
+Tecnologia | g1 | https://g1.globo.com/rss/g1/tecnologia/ | /guia/ /video/ /playlist/
+Tecnologia | Núcleo | https://nucleo.jor.br/rss/ | /institucional/ /republicacao/
+
+Ciência | Pesquisa FAPESP | https://revistapesquisa.fapesp.br/feed/
+Ciência | Folha | https://feeds.folha.uol.com.br/ciencia/rss091.xml | /colunas/ /blogs/
+Ciência | g1 | https://g1.globo.com/rss/g1/ciencia/ | /video/ /playlist/
+Ciência | Jornal da USP | https://jornal.usp.br/feed/ | /colunas /articulistas /radio-usp /podcast
