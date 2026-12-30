@@ -1,0 +1,26 @@
+# A edição do dia por RSS, sem IA. Não mexe se a de hoje já existe.
+name: Jornal do dia
+on:
+  schedule:
+    - cron: "17 8 * * *"    # 5h17 em Salvador
+    - cron: "23 9 * * *"    # 6h23, se a primeira não rodou
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: jornal
+jobs:
+  jornal:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m unittest discover tests
+      - run: python3 jornal.py --se-faltar
+      - run: |
+          git add edicoes ultima.md
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Jornal de $(TZ=America/Bahia date +%F), por RSS"
+          git pull --rebase
+          git push
