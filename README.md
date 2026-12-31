@@ -30,10 +30,13 @@ As regras do texto estão em [`EDITOR.md`](EDITOR.md).
 
 ## Quem faz todo dia
 
-1. Às 5h17, o GitHub monta a edição por RSS, sem IA (`.github/workflows/jornal.yml`).
-2. Perto das 5h50, uma tarefa agendada escreve por cima uma edição escolhida e resumida. Se ela falhar, vale a do passo 1.
+O GitHub, sozinho e sem IA (`.github/workflows/jornal.yml`). Às 5h17 ele lê os feeds, monta a edição e grava. Se esse horário falhar, tenta de novo às 6h23, 7h41 e 12h07. Se a edição do dia já existe, não mexe. Não precisa de computador ligado, conta nem chave.
 
 Horários de Salvador. O GitHub pode atrasar alguns minutos.
+
+Uma IA pode escrever por cima, com as regras do `EDITOR.md`. É opcional: sem ela, vale a edição por RSS.
+
+Para fazer à mão, sem instalar nada: no GitHub, **Actions > Jornal do dia > Run workflow**. Marque a caixa para trocar a edição de hoje por uma nova. Se der erro, é ali que ele aparece.
 
 ## O formato
 
