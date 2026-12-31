@@ -1,9 +1,12 @@
 # O jornal do dia por RSS, sem IA. Roda sozinho no GitHub: não depende de computador ligado, conta nem chave.
 name: Jornal do dia
 on:
-  # O GitHub pode atrasar horas ou pular um horário. Por isso começa de madrugada e tenta várias vezes:
-  # a primeira que rodar no dia faz a edição, as outras não mexem.
+  # O GitHub atrasa horas (de 3 a 7, em 31/12/2026) ou pula um horário. Por isso são vários, desde a véspera:
+  # se for pontual à noite, a edição do dia já existe e nada muda; se passar da meia-noite, faz a do dia novo.
   schedule:                 # em UTC; Salvador é três horas a menos
+    - cron: "23 21 * * *"   # 18h23 da véspera
+    - cron: "11 23 * * *"   # 20h11 da véspera
+    - cron: "41 1 * * *"    # 22h41 da véspera
     - cron: "17 3 * * *"    # 0h17
     - cron: "23 5 * * *"    # 2h23
     - cron: "11 7 * * *"    # 4h11
