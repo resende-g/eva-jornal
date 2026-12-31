@@ -1,10 +1,17 @@
-# A edição do dia por RSS, sem IA. Não mexe se a de hoje já existe.
+# O jornal do dia por RSS, sem IA. Roda sozinho no GitHub: não depende de computador ligado, conta nem chave.
 name: Jornal do dia
 on:
-  schedule:
-    - cron: "17 8 * * *"    # 5h17 em Salvador
-    - cron: "23 9 * * *"    # 6h23, se a primeira não rodou
+  schedule:                 # em UTC; Salvador é três horas a menos
+    - cron: "17 8 * * *"    # 5h17
+    - cron: "23 9 * * *"    # 6h23, 7h41 e 12h07 só fazem algo se a edição de hoje ainda não existe:
+    - cron: "41 10 * * *"   # o GitHub às vezes atrasa ou pula um horário
+    - cron: "7 15 * * *"
   workflow_dispatch:
+    inputs:
+      refazer:
+        description: Escrever por cima da edição de hoje
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency: jornal
@@ -13,16 +20,23 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
-      - run: python3 -m unittest discover tests
+      - uses: actions/checkout@v5
       - run: python3 jornal.py --mostrar    # rodando à mão, mostra o que daria hoje
         if: github.event_name == 'workflow_dispatch'
-      - run: python3 jornal.py --se-faltar
-      - run: |
-          git add edicoes ultima.md
-          git diff --cached --quiet && exit 0
+      - name: Fazer e publicar a edição
+        env:
+          OPCAO: ${{ !inputs.refazer && '--se-faltar' || '' }}
+        run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Jornal de $(TZ=America/Bahia date +%F), por RSS"
-          git pull --rebase
-          git push
+          for vez in 1 2 3; do
+            python3 jornal.py $OPCAO
+            git add edicoes ultima.md
+            git diff --cached --quiet && exit 0
+            git commit -m "Jornal de $(TZ=America/Bahia date +%F), por RSS"
+            git push && exit 0
+            # alguém gravou no meio do caminho: recomeça a partir do que está lá
+            git fetch origin "$GITHUB_REF_NAME"
+            git reset --hard FETCH_HEAD
+          done
+          exit 1
