@@ -30,9 +30,9 @@ As regras do texto estão em [`EDITOR.md`](EDITOR.md).
 
 ## Quem faz todo dia
 
-O GitHub, sozinho e sem IA (`.github/workflows/jornal.yml`). Às 5h17 ele lê os feeds, monta a edição e grava. Se esse horário falhar, tenta de novo às 6h23, 7h41 e 12h07. Se a edição do dia já existe, não mexe. Não precisa de computador ligado, conta nem chave.
+O GitHub, sozinho e sem IA (`.github/workflows/jornal.yml`). Ele lê os feeds, monta a edição e grava. Tenta às 0h17, 2h23, 4h11, 5h17, 6h23, 7h41 e 12h07: a primeira que rodar no dia faz a edição, as outras não mexem. Não precisa de computador ligado, conta nem chave.
 
-Horários de Salvador. O GitHub pode atrasar alguns minutos.
+Horários de Salvador. São vários, e desde a madrugada, porque o GitHub pode atrasar horas ou pular um deles.
 
 Uma IA pode escrever por cima, com as regras do `EDITOR.md`. É opcional: sem ela, vale a edição por RSS.
 

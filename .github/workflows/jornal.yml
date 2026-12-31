@@ -1,11 +1,16 @@
 # O jornal do dia por RSS, sem IA. Roda sozinho no GitHub: não depende de computador ligado, conta nem chave.
 name: Jornal do dia
 on:
+  # O GitHub pode atrasar horas ou pular um horário. Por isso começa de madrugada e tenta várias vezes:
+  # a primeira que rodar no dia faz a edição, as outras não mexem.
   schedule:                 # em UTC; Salvador é três horas a menos
+    - cron: "17 3 * * *"    # 0h17
+    - cron: "23 5 * * *"    # 2h23
+    - cron: "11 7 * * *"    # 4h11
     - cron: "17 8 * * *"    # 5h17
-    - cron: "23 9 * * *"    # 6h23, 7h41 e 12h07 só fazem algo se a edição de hoje ainda não existe:
-    - cron: "41 10 * * *"   # o GitHub às vezes atrasa ou pula um horário
-    - cron: "7 15 * * *"
+    - cron: "23 9 * * *"    # 6h23
+    - cron: "41 10 * * *"   # 7h41
+    - cron: "7 15 * * *"    # 12h07
   workflow_dispatch:
     inputs:
       refazer:
