@@ -61,4 +61,8 @@ feito: por feeds e regras, sem IA
 - ANPD — Agência Nacional de Proteção de Dados: entrou na curadoria.
 - PGE-BA — Procuradoria-Geral do Estado da Bahia: entrou na curadoria.
 
+## Fontes com problema
+
+- Querido Diário, Salvador, desde 01/01/2027: TimeoutError: The read operation timed out
+
 <!-- fim -->

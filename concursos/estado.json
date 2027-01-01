@@ -397,7 +397,12 @@
    "visto": "2027-01-01"
   }
  },
- "falhas": {},
+ "falhas": {
+  "Querido Diário, Salvador": {
+   "desde": "2027-01-01T15:23-03:00",
+   "erro": "TimeoutError: The read operation timed out"
+  }
+ },
  "curadoria": {
   "bcb-2026": {
    "id": "6e8ca628262c",
