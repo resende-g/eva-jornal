@@ -1,5 +1,6 @@
 """python3 -m unittest discover tests     Sem rede: os feeds daqui são inventados."""
 import datetime
+import json
 import pathlib
 import subprocess
 import sys
@@ -117,6 +118,53 @@ class Publicar(unittest.TestCase):
             self.assertNotEqual(r.returncode, 0)
             self.assertIn(motivo, r.stderr)
             self.assertEqual(arquivos, {})
+
+    def test_concursos_e_vagas_entram_na_edicao_de_uma_ia(self):
+        with tempfile.TemporaryDirectory() as t:
+            t = pathlib.Path(t)
+            gravar_painel(t / "concursos", J.datetime.datetime.now(J.FUSO))
+            bloco = J.concursos_e_vagas(J.datetime.datetime.now(J.FUSO), t / "concursos")
+        u = J.vestir(J.juntar(self.BOA, bloco), "2026-12-30", "x")
+        self.assertEqual(J.problemas(u, ["Ciência"]), [])
+        self.assertTrue(u.endswith(J.FIM + "\n"))
+        self.assertEqual(J.vestir(J.juntar(u, bloco), "2026-12-30", "x"), u, "refazer não repete o bloco")
+
+
+def gravar_painel(pasta, agora, **mais):
+    visto = agora.isoformat()
+    ontem = f"{agora - datetime.timedelta(days=1):%d/%m/%Y}"
+    base = {"link": "https://a.exemplo/1", "fonte": "F", "publicado": None, "visto": visto, "extraido": {}}
+    vaga = {**base, "grupo": "vagas", "empresa": "E", "modelo": "remoto", "cidade": None, "nota": "B", "pontos": 5}
+    radar = [{**base, "grupo": "concursos", "titulo": "Aberto", "extraido": {"vagas": {"valor": "3"}}},
+             {**base, "grupo": "concursos", "titulo": "Encerrado", "extraido": {"inscricoes": {"valor": "até " + ontem}}},
+             {**vaga, "titulo": "Vaga antiga", "visto": (agora - datetime.timedelta(days=5)).isoformat(), "pontos": 9, "nota": "S"},
+             {**vaga, "titulo": "Vaga nova"}, {**vaga, "titulo": "Vaga nova e melhor", "pontos": 7, "nota": "A"}]
+    datas = [{"data": d, "orgao": "O", "evento": e} for d, e in (("2020-01-01", "Passou"), (f"{agora:%Y-%m-%d}", "É hoje"))]
+    pasta.mkdir()
+    (pasta / "radar.json").write_text(json.dumps(radar))
+    (pasta / "estado.json").write_text(json.dumps({"datas": datas}))
+
+
+class ConcursosEVagas(unittest.TestCase):
+    def test_bloco(self):
+        with tempfile.TemporaryDirectory() as t:
+            pasta = pathlib.Path(t) / "concursos"
+            gravar_painel(pasta, AGORA)
+            b = J.concursos_e_vagas(AGORA, pasta)
+        self.assertIn("- **30/12.** O: É hoje.", b)
+        self.assertIn("- **Aberto.** vagas: 3, não conferido. [F](https://a.exemplo/1)", b)
+        for fora in ("Passou", "Encerrado"):
+            self.assertNotIn(fora, b)
+        ordem = [b.index(x) for x in ("Vaga nova e melhor", "Vaga nova.", "Vaga antiga")]
+        self.assertEqual(ordem, sorted(ordem))
+
+    def test_painel_quebrado_nao_derruba_o_jornal(self):
+        with tempfile.TemporaryDirectory() as t:
+            pasta = pathlib.Path(t)
+            self.assertEqual(J.concursos_e_vagas(AGORA, pasta), "")
+            (pasta / "estado.json").write_text("{torto")
+            self.assertEqual(J.concursos_e_vagas(AGORA, pasta), "")
+        self.assertEqual(J.juntar("# Corpo", ""), "# Corpo")
 
 
 if __name__ == "__main__":

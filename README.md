@@ -17,6 +17,8 @@ python3 jornal.py --mostrar      # monta e mostra
 python3 jornal.py                # monta e grava
 ```
 
+No fim entram os prazos de concursos e as vagas do dia, do [painel](concursos/README.md). Se o painel falhar, o jornal sai sem essa parte.
+
 O programa junta as matérias que falam do mesmo fato. O que saiu em mais veículos vem primeiro.
 
 ## Fazer uma edição com qualquer IA, ou à mão
@@ -59,8 +61,12 @@ Texto da manchete. ([Veículo](https://...))
 
 A última linha diz que o arquivo chegou inteiro. O `jornal.py` põe o cabeçalho e essa linha.
 
+## O painel de concursos
+
+O mesmo repositório faz, com feeds e regras, um painel público de concursos e vagas. Está tudo em [`concursos/`](concursos/README.md).
+
 ## Testes
 
 ```sh
-python3 -m unittest discover tests
+python3 -m unittest discover tests    # os do painel precisam de: pip install pyyaml
 ```

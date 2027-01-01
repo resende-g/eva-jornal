@@ -12,6 +12,8 @@ Vale para uma pessoa ou para qualquer IA. O repositório é público: aqui só e
 8. Salve num arquivo só com o corpo e rode `python3 jornal.py --publicar arquivo.md`. Ele confere e grava em `edicoes/` e em `ultima.md`.
 9. Commit na `main`, com a mensagem `Jornal de AAAA-MM-DD`, e push.
 
+As partes `## Concursos` e `## Vagas` entram sozinhas no fim, pelo `jornal.py`. Não escreva nenhuma das duas.
+
 O corpo:
 
 ```
