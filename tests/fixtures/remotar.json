@@ -1,0 +1,56 @@
+{
+ "data": [
+  {
+   "id": 176449,
+   "companyDisplayName": null,
+   "title": "Analista de Infraestrutura - Segurança Microsoft 365",
+   "subtitle": "Especialista em segurança do ecossistema Microsoft 365 e soluções Defender",
+   "description": "<p>A InterOp busca um Analista de Infraestrutura com foco em Segurança Microsoft 365 para atuar na avaliação, implementação e otimização dos controles de segurança do ecossistema Microsoft 365, visand",
+   "city": null,
+   "type": "remote",
+   "createdAt": "2026-12-14T09:40:47.179-03:00",
+   "jobSalary": {
+    "id": 164232,
+    "jobId": 176449,
+    "from": null,
+    "to": null,
+    "currency": null,
+    "type": "uninformed",
+    "createdAt": "2026-12-14T09:40:47.191-03:00",
+    "updatedAt": "2026-12-14T09:40:47.191-03:00"
+   },
+   "company": {
+    "name": "InterOp"
+   },
+   "jobRequirements": [
+    {
+     "description": "Ensino superior completo em Tecnologia da Informação, Ciência da Computação, Sistemas de Informação, Engenharia da Computação, Segurança da Informação ou áreas correlatas"
+    }
+   ]
+  },
+  {
+   "id": 168713,
+   "companyDisplayName": null,
+   "title": "Analista de Segurança Cibernética Sênior",
+   "subtitle": "Proteja dados e sistemas da Flash atuando em segurança da informação em um time remoto, em regime CLT.",
+   "description": "<p>A Flash é um <strong>ecossistema inteligente de soluções para RH e financeiro</strong> que simplifica toda a gestão do dia a dia de trabalho em uma única plataforma, desde a admissão e o controle d",
+   "city": null,
+   "type": "remote",
+   "createdAt": "2026-10-29T12:48:34.506-03:00",
+   "jobSalary": {
+    "id": 156496,
+    "jobId": 168713,
+    "from": 0,
+    "to": 0,
+    "currency": "BRL",
+    "type": "uninformed",
+    "createdAt": "2026-10-29T12:48:34.552-03:00",
+    "updatedAt": "2026-10-29T12:48:34.552-03:00"
+   },
+   "company": {
+    "name": "Flash"
+   },
+   "jobRequirements": []
+  }
+ ]
+}

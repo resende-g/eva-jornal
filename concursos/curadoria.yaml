@@ -1,0 +1,360 @@
+# A curadoria: os concursos que eu acompanho, editados à mão. O repositório é público: nada pessoal aqui.
+# As inscrições feitas ficam em privado.yaml, que não vai para o GitHub. Como editar: README.md desta pasta.
+# Confira com: python3 concursos.py --validar
+
+atualizado: 2027-01-01
+
+concursos:
+
+- id: bcb-2026
+  orgao: Banco Central do Brasil — BCB
+  cargo: Auditor do Banco Central (4 perfis, entre eles Segurança Cibernética e Inteligência de Dados)
+  edital: Edital nº 1/2026 – BCB (Auditor), de 24/12/2026, publicado no DOU de 28/12/2026, Seção 3
+  banca: FGV (Fundação Getulio Vargas)
+  situacao: Edital publicado; inscrições a partir de 04/01/2027
+  elegivel: sim
+  resumo_elegibilidade: Pode se inscrever em qualquer um dos quatro perfis, porque todos aceitam diploma de nível superior em qualquer área reconhecido pelo MEC. Na inscrição, escolhe-se um perfil e uma praça. Para a formação do Resende, os perfis que mais combinam são Segurança Cibernética e Inteligência de Dados.
+  atencao: A lotação é em Brasília, São Paulo ou Rio de Janeiro, conforme a praça escolhida; o perfil Segurança Cibernética só tem vagas em Brasília. A jornada é de 40 h semanais. Passar significa mudar de cidade. A prova pode ser feita em Salvador, porque é aplicada em todas as capitais.
+  remuneracao: R$ 20.000,00
+  vagas_total: 100 imediatas de Auditor + cadastro de reserva (15 em Segurança Cibernética e 38 em Inteligência de Dados), com reserva para PcD e para pessoas pretas, pardas, indígenas e quilombolas
+  jornada: 40 h semanais
+  lotacao: Brasília, São Paulo ou Rio de Janeiro (conforme o perfil e a praça)
+  inscricao:
+    inicio: 2027-01-04
+    fim: 2027-02-04
+    horario: de 04/01/2027, às 16h, a 04/02/2027, às 18h (horário de Brasília)
+    onde: Site da FGV, só pela internet
+    link: https://conhecimento.fgv.br/concursos/bcb26
+    taxa: R$ 100,00, por GRU
+    pagamento_ate: 2027-02-05
+    regras: Na inscrição, o candidato escolhe o perfil, a praça (cidade de lotação) e a capital onde fará a prova. O edital de Técnico (nível médio) é separado.
+  isencao:
+    periodo: 04/01/2027 (16h) a 06/01/2027 (18h), no site da FGV
+    quem:
+    - Inscritos no CadÚnico com renda familiar de até meio salário mínimo por pessoa
+    - Doadores de medula óssea em instituição reconhecida pelo Ministério da Saúde
+    resultado: A confirmar no edital. Cabe recurso em 2 dias úteis contra o indeferimento, e quem tiver o pedido negado ainda pode pagar a taxa até 05/02/2027.
+  formacoes:
+  - nome: Perfil 4 – Segurança Cibernética (Brasília)
+    vagas: '15'
+    requisito: Graduação em qualquer área
+    pode: sim
+  - nome: Perfil 3 – Inteligência de Dados (Brasília 26, São Paulo 7, Rio de Janeiro 5)
+    vagas: '38'
+    requisito: Graduação em qualquer área
+    pode: sim
+  - nome: Perfil 1 – Supervisão (Brasília 19, São Paulo 18)
+    vagas: '37'
+    requisito: Graduação em qualquer área
+    pode: sim
+  - nome: Perfil 2 – Política Econômica (Brasília)
+    vagas: '10'
+    requisito: Graduação em qualquer área
+    pode: sim
+  - nome: Técnico do Banco Central (Edital nº 2/2026, nível médio, R$ 8.300,00, taxa R$ 70,00)
+    vagas: '50'
+    requisito: Ensino médio completo
+    pode: sim, mas é outro edital; conferir se as provas coincidem
+  requisitos_gerais:
+  - Diploma de nível superior em qualquer área, reconhecido pelo MEC (exigido na posse)
+  - Ser brasileiro (ou português amparado pelo Estatuto da Igualdade)
+  - Estar em dia com obrigações eleitorais e, para homens, militares
+  - Demais requisitos de posse previstos no edital
+  etapas:
+  - Prova objetiva com 90 questões de múltipla escolha (manhã, 8h às 13h)
+  - Prova discursiva com 2 questões de conhecimentos especializados, no mesmo dia (16h às 20h)
+  - Avaliação de títulos (classificatória, até 10 pontos)
+  - Sindicância da vida pregressa (eliminatória)
+  - Programa de capacitação (eliminatório), com 92 horas em 12 dias, principalmente online, e prova presencial em Brasília, Rio de Janeiro ou São Paulo
+  datas:
+  - data: 2027-01-04
+    evento: Abrem inscrições e pedidos de isenção (16h)
+  - data: 2027-01-06
+    evento: Último dia para pedir isenção (18h)
+  - data: 2027-02-04
+    evento: Fim das inscrições (18h)
+  - data: 2027-02-05
+    evento: Último dia para pagar a taxa
+  - data: 2027-04-05
+    evento: Divulgação dos locais de prova (a partir desta data)
+  - data: 2027-04-11
+    evento: Provas objetiva e discursiva (data provável; nas capitais, inclusive Salvador)
+  ter_em_maos:
+  - CPF e documento de identidade
+  - E-mail e celular para o cadastro na FGV
+  - Escolher o perfil e a praça (por exemplo, Segurança Cibernética em Brasília) e a capital de prova (Salvador)
+  - NIS, se for pedir isenção pelo CadÚnico (de 04 a 06/01)
+  fontes:
+  - nome: Página do concurso na FGV (inscrição e editais)
+    url: https://conhecimento.fgv.br/concursos/bcb26
+  - nome: Edital de Auditor (PDF oficial, site da FGV)
+    url: https://conhecimento.fgv.br/sites/default/files/concursos/edital-auditor_bcn-2026.pdf
+  - nome: DOU — Edital nº 1/2026, de 24/12/2026
+    url: https://www.in.gov.br/web/dou/-/edital-n-1/2026-de-24-de-dezembro-de-2026-752803951
+  - nome: Questão de Tempo — resumo do edital (cópia, não oficial)
+    url: https://www.questaodetempo.com/blog/concurso-banco-central-2026
+
+- id: receita-federal-2026
+  orgao: Receita Federal do Brasil
+  cargo: Analista-Tributário e Auditor-Fiscal da Receita Federal
+  edital: Edital nº 1/2026 – RFB, publicado no DOU de 18/12/2026
+  banca: FGV (Fundação Getulio Vargas)
+  situacao: Inscrições abertas
+  elegivel: sim
+  resumo_elegibilidade: Pode se inscrever nos dois cargos, porque o edital aceita diploma de nível superior em qualquer área reconhecido pelo MEC. Só é possível escolher um cargo, porque as provas são no mesmo dia.
+  atencao: A lotação ainda não foi definida e pode ser em qualquer lugar do país. O curso de formação é presencial em São Paulo (160 h para Analista e 240 h para Auditor). Passar pode significar mudar de cidade.
+  remuneracao: 'Analista-Tributário: R$ 12.735,99 · Auditor-Fiscal: R$ 22.921,71'
+  vagas_total: 146 (116 de Analista-Tributário e 30 de Auditor-Fiscal), com reserva para pessoas negras, indígenas, quilombolas e PcD
+  jornada: A confirmar no edital
+  lotacao: A confirmar no edital (a Receita divulgará depois)
+  inscricao:
+    inicio: 2026-12-21
+    fim: 2027-02-04
+    horario: de 21/12/2026, às 16h, a 04/02/2027, às 16h (horário de Brasília)
+    onde: Site da FGV, só pela internet
+    link: https://conhecimento.fgv.br/concursos/rfb26
+    taxa: R$ 130,00 (Analista-Tributário) ou R$ 230,00 (Auditor-Fiscal), por DARF (aceita Pix)
+    pagamento_ate: 2027-02-05
+    regras: Inscrição pelo site da FGV. Conferir no edital se é possível trocar de cargo depois de pagar.
+  isencao:
+    periodo: 21/12/2026 a 05/01/2027, no site da FGV
+    quem:
+    - Inscritos no CadÚnico com renda familiar de até meio salário mínimo por pessoa
+    - Pessoas que comprovem hipossuficiência econômica, conforme o edital
+    - Doadores de medula óssea em instituição reconhecida pelo Ministério da Saúde
+    resultado: Resultado definitivo dos pedidos de isenção em 01/02/2027, segundo resumos do edital. Quem tiver o pedido negado ainda pode pagar a taxa até 05/02/2027.
+  formacoes:
+  - nome: Analista-Tributário
+    vagas: '116'
+    requisito: Graduação em qualquer área
+    pode: sim
+  - nome: Auditor-Fiscal
+    vagas: '30'
+    requisito: Graduação em qualquer área
+    pode: sim
+  requisitos_gerais:
+  - Diploma de nível superior em qualquer área, reconhecido pelo MEC (exigido na posse)
+  - Demais requisitos de posse previstos no edital
+  etapas:
+  - 'Prova objetiva com 140 questões: 60 de conhecimentos básicos e 80 de específicos (português, inglês, raciocínio lógico, direito, contabilidade e legislação tributária, conforme o cargo)'
+  - 'Prova discursiva no mesmo dia: 1 questão para Analista e 2 para Auditor'
+  - 'Para passar: não zerar nenhuma disciplina e fazer 50% em básicos e em específicos'
+  - Investigação social
+  - Curso de formação presencial em São Paulo
+  datas:
+  - data: 2026-12-21
+    evento: Abrem inscrições e pedidos de isenção
+  - data: 2027-01-05
+    evento: Último dia para pedir isenção
+  - data: 2027-02-01
+    evento: Resultado definitivo dos pedidos de isenção
+  - data: 2027-02-04
+    evento: Fim das inscrições (16h)
+  - data: 2027-02-05
+    evento: Último dia para pagar a taxa
+  - data: 2027-03-21
+    evento: Provas objetiva e discursiva, de manhã e à tarde, nas capitais (confirmar Salvador no edital)
+  ter_em_maos:
+  - CPF e documento de identidade
+  - E-mail e celular para o cadastro na FGV
+  - Escolher o cargo (Analista-Tributário ou Auditor-Fiscal)
+  - NIS, se for pedir isenção pelo CadÚnico (até 05/01)
+  fontes:
+  - nome: Página do concurso na FGV (inscrição e edital)
+    url: https://conhecimento.fgv.br/concursos/rfb26
+  - nome: BPMoney — Receita Federal abre concurso com 146 vagas (resumo do edital)
+    url: https://bpmoney.com.br/economia/receita-federal-concurso-146-vagas-salario-22-mil/
+  - nome: Gran Cursos — Edital Receita Federal 2026 (resumo, com link para o edital)
+    url: https://blog.grancursosonline.com.br/concurso-receita-federal-edital-publicado-2026/
+  - nome: Folha BV — Receita Federal abre concurso com 146 vagas (cronograma da isenção; resumo, não é o edital)
+    url: https://www.folhabv.com.br/concursos-e-emprego/receita-federal-abre-concurso-com-146-vagas-e-salarios-de-ate-r-229-mil/
+
+- id: anpd-2026
+  orgao: ANPD — Agência Nacional de Proteção de Dados
+  cargo: Especialista em Regulação de Proteção de Dados
+  edital: Edital nº 1 – ANPD, de 18/12/2026 (DOU de 21/12/2026, Seção 3, pp. 161–175)
+  banca: Cebraspe
+  situacao: Inscrições abertas (desde 28/12/2026, às 10h)
+  elegivel: sim
+  resumo_elegibilidade: Pode se inscrever nas formações “Qualquer Formação” e “Dados e Regulação”, que aceitam graduação em qualquer área. Não pode em Direito (precisa do diploma) nem em TI (exige bacharelado ou licenciatura).
+  atencao: Lotação em Brasília/DF, 40 h semanais, e curso de formação com 80 h presenciais em Brasília. Passar significa mudar de cidade.
+  remuneracao: R$ 17.726,42
+  vagas_total: 50 imediatas + cadastro de reserva
+  jornada: 40 h semanais
+  lotacao: Brasília/DF
+  inscricao:
+    inicio: 2026-12-28
+    fim: 2027-01-25
+    horario: de 28/12/2026, às 10h, a 25/01/2027, às 18h (horário de Brasília)
+    onde: Site do Cebraspe, só pela internet
+    link: https://www.cebraspe.org.br/concursos/anpd_26
+    taxa: R$ 160,00, pela PagTesouro (Pix, cartão ou carteira digital)
+    pagamento_ate: 2027-02-19
+    regras: Uma inscrição por CPF. Formação, cidade de prova e sistema de concorrência podem ser alterados durante o período; vale a última alteração.
+  isencao:
+    periodo: 28/12/2026 a 25/01/2027 (junto com a inscrição)
+    quem:
+    - Inscritos no CadÚnico, informando o NIS e declarando família de baixa renda
+    - Renda familiar por pessoa de até 1,5 salário mínimo, comprovada conforme o Anexo III do edital
+    - Doadores de medula óssea, com atestado ou laudo médico
+    resultado: Resultado provisório de 03 a 05/02/2027 e final em 17/02/2027. Quem tiver o pedido negado precisa pagar a taxa até 19/02/2027.
+  formacoes:
+  - nome: Qualquer Formação
+    vagas: '10'
+    requisito: Graduação em qualquer área
+    pode: sim
+  - nome: Dados e Regulação
+    vagas: '10'
+    requisito: Graduação em qualquer área
+    pode: sim
+  - nome: Direito
+    vagas: '25'
+    requisito: Graduação em Direito
+    pode: não
+  - nome: Tecnologia da Informação
+    vagas: '5'
+    requisito: Bacharelado ou licenciatura em Computação, ou bacharelado em TI ou Ciência de Dados
+    pode: não
+  requisitos_gerais:
+  - Ser brasileiro (ou português amparado pelo Estatuto da Igualdade)
+  - Estar em dia com obrigações eleitorais e, para homens, militares
+  - Ter 18 anos completos na posse
+  - Diploma de graduação registrado, de instituição reconhecida pelo MEC (exigido na posse)
+  etapas:
+  - 'Provas objetivas (certo ou errado): 50 itens de conhecimentos básicos e 70 de específicos'
+  - 'Prova discursiva no mesmo dia: redação e uma questão'
+  - Avaliação de títulos (pós-graduação e experiência de nível superior na área)
+  - 'Curso de formação: 120 h-aula, 80 presenciais em Brasília e 40 a distância'
+  datas:
+  - data: 2026-12-28
+    evento: Abrem inscrições e pedidos de isenção
+  - data: 2027-01-25
+    evento: Fim das inscrições e da isenção (18h)
+  - data: 2027-02-19
+    evento: Último dia para pagar a taxa
+  - data: 2027-04-18
+    evento: Provas objetiva e discursiva (à tarde, 5 h; nas 27 capitais, inclusive Salvador)
+  ter_em_maos:
+  - CPF e documento de identidade
+  - E-mail e celular para o cadastro no Cebraspe
+  - Escolher a formação (Qualquer Formação ou Dados e Regulação) e a cidade de prova (Salvador)
+  - NIS, se for pedir isenção pelo CadÚnico
+  fontes:
+  - nome: Edital completo (PDF oficial, site do Cebraspe)
+    url: https://cdn.cebraspe.org.br/concursos/ANPD_26/arquivos/377D9A2E4AD60C674546E6DD5AA50A1989AFE4FCADDB7868CEB38F4B39233F02.pdf
+  - nome: ANPD (gov.br) — ANPD publica edital do 1º concurso público
+    url: https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-edital-do-1o-concurso-publico-de-sua-historia-com-50-vagas-para-especialistas
+  - nome: Atlas Público — resumo do edital, com link para o DOU
+    url: https://atlaspublico.com.br/noticias/anpd-publica-edital-de-concurso-com-50-vagas-imediatas-e-113262
+
+- id: pge-ba-2026
+  orgao: PGE-BA — Procuradoria-Geral do Estado da Bahia
+  cargo: Analista de Procuradoria – Área de Apoio Administrativo
+  edital: Edital SAEB nº 06/2026, de 18/12/2026 (DOE de 19/12/2026)
+  banca: Fundação Carlos Chagas (FCC)
+  situacao: Edital publicado
+  elegivel: sim
+  resumo_elegibilidade: Pode se inscrever em Analista – Apoio Administrativo, que aceita qualquer curso superior completo. Apoio Jurídico exige bacharelado em Direito, e Apoio Calculista exige Contábeis, Economia, Administração, Engenharia ou Matemática.
+  atencao: São só 6 vagas nessa área (4 de ampla concorrência e 2 para pessoas negras). O trecho lido do edital não mostra jornada nem lotação exata; a sede da PGE fica em Salvador. Conferir antes de pagar, por causa das aulas da UFBA.
+  remuneracao: R$ 5.534,14 (vencimento de R$ 2.796,77 + GEAP de R$ 2.737,37)
+  vagas_total: 6 nesta área (65 de Analista no total; 115 no concurso)
+  jornada: A confirmar no edital
+  lotacao: A confirmar no edital (sede em Salvador)
+  inscricao:
+    inicio: 2027-01-11
+    fim: 2027-02-19
+    horario: de 11/01/2027, às 10h, a 19/02/2027, às 23h59 (horário de Brasília)
+    onde: Site da Fundação Carlos Chagas, só pela internet
+    link: https://www.concursosfcc.com.br
+    taxa: R$ 190,00 (nível superior)
+    pagamento_ate: 2027-02-22
+    regras: Antes das inscrições há prazo de impugnação do edital, em 04 e 05/01/2027.
+  isencao:
+    periodo: 11/01/2027 a 15/01/2027
+    quem:
+    - Critérios no edital (item de isenção)
+    resultado: Ver cronograma do edital.
+  formacoes:
+  - nome: Analista – Apoio Administrativo
+    vagas: '6'
+    requisito: Qualquer curso superior completo
+    pode: sim
+  - nome: Analista – Apoio Jurídico
+    vagas: '33'
+    requisito: Bacharelado em Direito
+    pode: não
+  - nome: Analista – Apoio Calculista
+    vagas: '26'
+    requisito: Contábeis, Economia, Administração, Engenharia ou Matemática
+    pode: não
+  - nome: Assistente de Procuradoria (nível médio)
+    vagas: '50'
+    requisito: Ensino médio completo; R$ 1.950,40; taxa R$ 120,00
+    pode: sim, mas abaixo da faixa salarial
+  requisitos_gerais:
+  - Diploma de curso superior completo (para Analista)
+  - Demais requisitos gerais de posse previstos no edital
+  etapas:
+  - Prova objetiva
+  - Prova discursiva (para Analista, três questões de conhecimentos específicos)
+  datas:
+  - data: 2027-01-04
+    evento: Prazo de impugnação do edital (04 e 05/01)
+  - data: 2027-01-11
+    evento: Abrem inscrições e pedidos de isenção
+  - data: 2027-01-15
+    evento: Fim dos pedidos de isenção
+  - data: 2027-02-19
+    evento: Fim das inscrições (23h59)
+  - data: 2027-02-22
+    evento: Último dia para pagar a taxa
+  - data: 2027-04-25
+    evento: 'Provas (data provisória: o item 11.1 diz 25/04; o Anexo II diz 24/04 para a objetiva e 04/07 para a discursiva)'
+  ter_em_maos:
+  - CPF e documento de identidade
+  - Cadastro no site da FCC
+  - Confirmar jornada e lotação no edital antes de pagar
+  fontes:
+  - nome: Edital de Analista e Assistente (PDF oficial, site da PGE-BA)
+    url: https://www.ba.gov.br/pge/sites/site-pge/files/2026-12/EDITAL%20DE%20ABERTURA%20-%20ANALISTA%20E%20ASSISTENTE%20DE%20PROCURADORIA.pdf
+  - nome: Qconcursos Folha Dirigida — resumo do edital
+    url: https://folha.qconcursos.com/n/concurso-pge-ba-2026-edital
+  - nome: Atlas Público — Bahia abre concurso com 115 vagas
+    url: https://atlaspublico.com.br/estados/ba/noticias/bahia-abre-concurso-com-115-vagas-para-analistas-e-113023
+
+fora_do_perfil:
+- nome: PGE-BA — Procurador do Estado (20 vagas, R$ 11.256,87)
+  motivo: Exige bacharelado em Direito.
+  url: https://www.ba.gov.br/pge/sites/site-pge/files/2026-12/EDITAL%20DE%20ABERTURA%20-%20PROCURADOR%20DO%20ESTADO%20CLASSE%20INICIAL.pdf
+- nome: IF Baiano — Professor Substituto de Informática, campus Bom Jesus da Lapa (Edital nº 259/2026; inscrições de 23/12/2026 a 10/01/2027)
+  motivo: É presencial em Bom Jesus da Lapa, no oeste da Bahia, com 40 h semanais. Isso não cabe na rotina de Salvador nem nas aulas da UFBA. Além disso, o edital pede formação em computação ou área afim, e falta confirmar se o tecnólogo em Segurança da Informação é aceito.
+  url: https://concurso.ifbaiano.edu.br
+- nome: 'Defensoria Pública do DF — Analista de Apoio à Assistência Judiciária, áreas de TI (Banco de Dados, Desenvolvimento de Sistemas e Redes: 1 vaga imediata cada + cadastro de reserva; R$ 11.514,95; inscrições de 03/12/2026 a 07/01/2027; taxa R$ 110,00; prova em 21/02/2027; banca Instituto ACCESS)'
+  motivo: A lotação é no Distrito Federal e cada área de TI tem só 1 vaga imediata. O requisito é graduação em TI, ou graduação em qualquer área com especialização em TI. Falta confirmar no edital oficial se o tecnólogo em Segurança da Informação basta sozinho. Dados tirados de um resumo de cursinho (Gran Cursos), não do edital oficial.
+  url: https://concursos.access.org.br
+- nome: Banco do Nordeste — Especialista Técnico – Analista de Sistemas (110 vagas imediatas + 330 de reserva; banca FGV; concurso previsto para o 1º semestre de 2027)
+  motivo: Ainda não há edital. O cargo exige formação superior específica na área, e falta confirmar no edital se o tecnólogo em Segurança da Informação é aceito.
+  url: https://www.bnb.gov.br/imprensa/noticias/-/asset_publisher/QGdgGhxvRtMv/content/banco-do-nordeste-anuncia-concurso-p%C3%BAblico-para-provimento-de-vagas-de-n%C3%ADveis-m%C3%A9dio-e-superior/44540
+
+vagas:
+- nivel: B
+  empresa: Air Company
+  cargo: Consultor(a) ServiceNow – GRC/IRM
+  modelo: Remoto (Brasil)
+  salario: Não informado; estimado R$ 4.000–6.000
+  prazo: Não informado (publicada em 30/12/2026)
+  url: https://vagas.comunidadevibecoders.com.br/vagas/junior/i7834.md
+- nivel: A
+  empresa: Efí (Efí Bank)
+  cargo: Pessoa Engenheira de Cibersegurança Júnior
+  modelo: Remoto, tempo integral
+  salario: Não informado; estimado R$ 4.000–6.000
+  prazo: Não informado (publicada em 24/12/2026)
+  url: https://vagas.comunidadevibecoders.com.br/vagas/junior/j4zn4.md
+- nivel: B
+  empresa: ALTAS Networks & Telecom
+  cargo: Analista de Cibersegurança Júnior — Defensive Cybersecurity
+  modelo: Remoto, CLT
+  salario: Não informado; estimado R$ 3.500–5.000
+  prazo: Não informado (publicada em 29/12/2026)
+  url: https://vagas.comunidadevibecoders.com.br/vagas/junior/maqh8.md

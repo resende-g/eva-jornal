@@ -4,7 +4,7 @@ on:
   pull_request:
   push:
     branches: [main]
-    paths: [jornal.py, fontes.txt, "tests/**", ".github/workflows/**"]
+    paths: [jornal.py, fontes.txt, concursos.py, "concursos/*.yaml", concursos/fontes.txt, "concursos/pagina/**", "tests/**", ".github/workflows/**"]
 permissions:
   contents: read
 jobs:
@@ -13,4 +13,8 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - run: pip install --quiet pyyaml==6.0.3    # só o painel de concursos usa
       - run: python3 -m unittest discover tests

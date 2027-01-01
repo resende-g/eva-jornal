@@ -1,0 +1,17 @@
+# grupo | nome | formato | endereço | o que pular (pedaços do link, separados por espaço)
+# {busca} vira cada termo de "buscas", em regras.yaml. O que foi testado e ficou fora está em FONTES.md.
+
+concursos | PCI Concursos, Bahia | pci | https://www.pciconcursos.com.br/concursos/nordeste/#BA
+concursos | PCI Concursos, nacional | pci | https://www.pciconcursos.com.br/concursos/nacional/
+concursos | Gran Cursos, Bahia | wordpress | https://blog.grancursosonline.com.br/wp-json/wp/v2/posts?categories=19&per_page=30&_fields=title,link,date_gmt,excerpt
+concursos | Gran Cursos | rss | https://blog.grancursosonline.com.br/feed/
+concursos | JC Concursos | rss | https://jcconcursos.com.br/feed/ | /ofertas/
+concursos | Estratégia Concursos | rss | https://concursos.estrategia.com/portal/feed/
+concursos | Direção Concursos | sitemap | https://www.direcaoconcursos.com.br/server-sitemap-news.xml
+concursos | Qconcursos Folha Dirigida | sitemap | https://atreus-sitemap.qconcursos.com/daily_sitemaps/sitemap.xml.gz
+concursos | FGV | fgv | https://conhecimento.fgv.br/concursos
+concursos | Querido Diário, Salvador | diario | https://api.queridodiario.org.br/gazettes?territory_ids=2927408&querystring=%22abertura+de+inscri%C3%A7%C3%B5es%22&size=10&sort_by=descending_date
+
+vagas | Gupy | gupy | https://portal.gupy.io/api/job-search/jobs?jobName={busca}&limit=50&offset=0&sortBy=publishedDate&sortOrder=desc
+vagas | Remotar | remotar | https://api.remotar.com.br/jobs?search={busca}
+vagas | Comunidade Vibe Coders | vibe | https://vagas.comunidadevibecoders.com.br/vagas/para/ciberseguranca-junior.md

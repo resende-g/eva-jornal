@@ -1,0 +1,59 @@
+# O painel de concursos: feeds, regras e um arquivo editado à mão. Sem IA, conta nem chave.
+# Separado do jornal de propósito: um erro aqui não deixa o Kindle sem edição.
+name: Painel de concursos
+on:
+  schedule:                 # em UTC; Salvador é três horas a menos
+    - cron: "37 20 * * *"   # 17h37, antes da primeira tentativa do jornal, que leva as vagas ao Kindle
+    - cron: "37 8 * * *"    # 5h37
+    - cron: "47 10 * * *"   # 7h47, se o GitHub pular o primeiro
+  push:                     # editou a curadoria, as regras ou a página: atualiza na hora
+    branches: [main]
+    paths: [concursos.py, concursos/curadoria.yaml, concursos/regras.yaml, concursos/fontes.txt, "concursos/pagina/**", .github/workflows/concursos.yml]
+  workflow_dispatch:
+permissions:
+  contents: write           # gravar radar, estado, feed e resumo
+  pages: write              # publicar a página
+  id-token: write           # exigido pelo GitHub Pages
+concurrency: concursos
+jobs:
+  painel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.publicar.outputs.page_url }}concursos/
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - run: pip install --quiet pyyaml==6.0.3
+      - name: Conferir a curadoria
+        run: python3 concursos.py --validar    # se falhar, para aqui: nada é publicado
+      - uses: actions/cache@v4                 # ETag e data dos feeds, fora do repositório
+        with:
+          path: concursos/.cache
+          key: feeds-${{ github.run_id }}
+          restore-keys: feeds-
+      - name: Buscar, aplicar as regras e gravar
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for vez in 1 2 3; do
+            python3 concursos.py
+            git add concursos
+            git diff --cached --quiet && exit 0
+            git commit -m "Painel de $(TZ=America/Bahia date +%F), por feeds"
+            git push && exit 0
+            # alguém gravou no meio do caminho: recomeça a partir do que está lá
+            git fetch origin "$GITHUB_REF_NAME"
+            git reset --hard FETCH_HEAD
+          done
+          exit 1
+      - run: python3 concursos.py --pagina _site/concursos
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+      - id: publicar
+        uses: actions/deploy-pages@v4

@@ -10,12 +10,16 @@
 Como escolhe sem IA: junta as matérias que falam do mesmo fato pelas palavras do título. Fato que saiu
 em mais veículos vem primeiro; depois, o mais novo. Cada seção leva até cinco, sem repetir veículo demais.
 As fontes estão em fontes.txt.
+
+No fim vão as partes Concursos e Vagas, com o que o concursos.py gravou em concursos/. Se aquilo faltar ou
+estiver quebrado, o jornal sai sem elas.
 """
 import argparse
 import concurrent.futures
 import datetime
 import email.utils
 import html
+import json
 import pathlib
 import re
 import sys
@@ -244,6 +248,53 @@ def redigir(jornal, agora):
     return "\n".join(linhas)
 
 
+def concursos_e_vagas(agora, pasta=AQUI / "concursos", quantos=5):
+    """As partes Concursos e Vagas: os próximos prazos e os itens do radar, os novos primeiro. Nunca derruba o jornal."""
+    try:
+        hoje = f"{agora:%Y-%m-%d}"
+        dia = lambda d: f"{d[8:10]}/{d[5:7]}"
+        estado = json.loads((pasta / "estado.json").read_text(encoding="utf-8"))
+        radar = json.loads((pasta / "radar.json").read_text(encoding="utf-8"))
+
+        def encerrado(i):
+            fins = re.findall(r"(\d\d)/(\d\d)/(\d{4})", i["extraido"].get("inscricoes", {}).get("valor", ""))
+            return bool(fins) and "-".join(reversed(fins[-1])) < hoje
+
+        def melhores(grupo):
+            idade = lambda d: (agora.date() - datetime.date.fromisoformat(d[:10])).days
+            itens = [i for i in radar if i["grupo"] == grupo and idade(i["publicado"] or i["visto"]) <= 30 and not encerrado(i)]
+            # os de ontem para cá vêm antes; depois, a nota; por fim, o mais recente. O sort mantém a ordem do radar
+            return sorted(itens, key=lambda i: (idade(i["visto"]) > 1, -i.get("pontos", 0)))[:quantos]
+
+        def linha(i, *partes):
+            return f"- **{ponto(i['titulo'])}** {ponto(', '.join(p for p in partes if p))} [{i['fonte']}]({i['link']})"
+
+        datas = [d for d in estado["datas"] if d["data"] >= hoje][:quantos]
+        linhas = ["## Concursos", ""] + [f"- **{dia(d['data'])}.** {d['orgao']}: {ponto(d['evento'])}" for d in datas]
+        rotulos = (("vagas", "vagas: "), ("salario", "salário: "), ("inscricoes", "inscrições: "))
+        for i in melhores("concursos"):
+            linhas.append(linha(i, *(r + i["extraido"][k]["valor"] for k, r in rotulos if k in i["extraido"]), "não conferido"))
+        linhas += ["", "## Vagas", ""]
+        for i in melhores("vagas"):
+            salario = i["extraido"].get("salario", {}).get("valor")
+            linhas.append(linha(i, i["empresa"], i["modelo"], i["cidade"], salario, f"nota automática {i['nota']}"))
+        if linhas[-1] == "":
+            linhas.append("Nenhuma vaga hoje.")
+        return "\n".join(linhas)
+    except Exception as erro:  # arquivo que falta, JSON torto, campo que mudou
+        print(f"jornal sem concursos e vagas: {type(erro).__name__}: {erro}", file=sys.stderr)
+        return ""
+
+
+def juntar(corpo, bloco):
+    """Põe o bloco no fim, antes da linha 'Edição montada'. Se o corpo já trouxer um, troca."""
+    if not bloco:
+        return corpo
+    corpo = re.sub(r"(?ms)^## (Concursos|Vagas)\s*$.*?(?=^## |^Edição montada|^<!-- fim|\Z)", "", corpo)
+    antes, montada, resto = corpo.partition("\nEdição montada")
+    return f"{antes.replace(FIM, '').rstrip()}\n\n{bloco}\n{montada}{resto}"
+
+
 def vestir(corpo, dia, feito):
     """Põe o cabeçalho e a marca do fim. O corpo é só o Markdown."""
     corpo = re.sub(r"\A---\n.*?\n---\n", "", corpo.replace("\r\n", "\n").lstrip("\ufeff\n "), flags=re.S)
@@ -300,7 +351,7 @@ def main():
     secoes = list(dict.fromkeys(f["secao"] for f in lista))
 
     if o.publicar:
-        texto = vestir(pathlib.Path(o.publicar).read_text(encoding="utf-8"), dia, limpo(o.feito))
+        texto = vestir(juntar(pathlib.Path(o.publicar).read_text(encoding="utf-8"), concursos_e_vagas(agora)), dia, limpo(o.feito))
         ruins = problemas(texto, secoes)
         if ruins:
             sys.exit("Não publiquei: " + "; ".join(ruins) + ".")
@@ -317,7 +368,7 @@ def main():
     corpo = redigir(escolher(noticias, agora, secoes), agora)
     if not corpo:
         sys.exit("Nenhuma fonte respondeu: a edição de hoje não foi feita.")
-    texto = vestir(corpo, dia, "por RSS, sem IA")
+    texto = vestir(juntar(corpo, concursos_e_vagas(agora)), dia, "por RSS, sem IA")
     if o.mostrar:
         return print(texto)
     gravar(texto, dia)
