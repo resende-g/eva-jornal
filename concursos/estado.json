@@ -1,0 +1,625 @@
+{
+ "vistos": {
+  "0139830d8f8e": {
+   "titulo": "6ff607adab7f",
+   "visto": "2027-01-01"
+  },
+  "01c1a80b71f9": {
+   "titulo": "2cd495df8833",
+   "visto": "2027-01-01"
+  },
+  "03971ad02617": {
+   "titulo": "090686320a21",
+   "visto": "2027-01-01"
+  },
+  "048537610d44": {
+   "titulo": "2bde41826cb7",
+   "visto": "2027-01-01"
+  },
+  "04eef4d1d943": {
+   "titulo": "a92534fa27f6",
+   "visto": "2027-01-01"
+  },
+  "05e58bc31688": {
+   "titulo": "4d9396c5eb9e",
+   "visto": "2027-01-01"
+  },
+  "0f42ae636aa7": {
+   "titulo": "58903ff034c6",
+   "visto": "2027-01-01"
+  },
+  "0f4e67fc0661": {
+   "titulo": "ea0f480cd3e4",
+   "visto": "2027-01-01"
+  },
+  "1034b7699630": {
+   "titulo": "f0f51fb945a8",
+   "visto": "2027-01-01"
+  },
+  "144abef69c4f": {
+   "titulo": "f0936c860899",
+   "visto": "2027-01-01"
+  },
+  "19201799281a": {
+   "titulo": "37aeef410149",
+   "visto": "2027-01-01"
+  },
+  "1abe6f202dad": {
+   "titulo": "b1ff46aa3009",
+   "visto": "2027-01-01"
+  },
+  "1c59be7a255b": {
+   "titulo": "5044d5f022af",
+   "visto": "2027-01-01"
+  },
+  "1d98d5e23baa": {
+   "titulo": "4cf23c3eed13",
+   "visto": "2027-01-01"
+  },
+  "1fffea88a933": {
+   "titulo": "675813614ab4",
+   "visto": "2027-01-01"
+  },
+  "21ad260a36f1": {
+   "titulo": "d5e435ff4dab",
+   "visto": "2027-01-01"
+  },
+  "2465f67b0aca": {
+   "titulo": "16af23e4c0e7",
+   "visto": "2027-01-01"
+  },
+  "25b9cb59d179": {
+   "titulo": "61d6965eba6a",
+   "visto": "2027-01-01"
+  },
+  "29b3a1ace437": {
+   "titulo": "432eca241a63",
+   "visto": "2027-01-01"
+  },
+  "2a4e52fcbde9": {
+   "titulo": "fbfdfbc359eb",
+   "visto": "2027-01-01"
+  },
+  "2bc4ac244e0b": {
+   "titulo": "282f20eded34",
+   "visto": "2027-01-01"
+  },
+  "2d706919943d": {
+   "titulo": "151c41c276f3",
+   "visto": "2027-01-01"
+  },
+  "2ef85d08bdf0": {
+   "titulo": "656c02aa5c77",
+   "visto": "2027-01-01"
+  },
+  "37f2623113db": {
+   "titulo": "52d1b92b122a",
+   "visto": "2027-01-01"
+  },
+  "3e0cb004a1e5": {
+   "titulo": "8cae9e766da6",
+   "visto": "2027-01-01"
+  },
+  "3f7bba4b7bd2": {
+   "titulo": "df381368a042",
+   "visto": "2027-01-01"
+  },
+  "4245c713f7f6": {
+   "titulo": "a13a5faa11c8",
+   "visto": "2027-01-01"
+  },
+  "47e910b5428b": {
+   "titulo": "56530aa7687a",
+   "visto": "2027-01-01"
+  },
+  "4a008f5a0787": {
+   "titulo": "6252491bdcad",
+   "visto": "2027-01-01"
+  },
+  "4ae2b68c4224": {
+   "titulo": "559728aff508",
+   "visto": "2027-01-01"
+  },
+  "4d4601361c2e": {
+   "titulo": "6894705f8d0f",
+   "visto": "2027-01-01"
+  },
+  "52ab1af500ac": {
+   "titulo": "879fc5216d7b",
+   "visto": "2027-01-01"
+  },
+  "57ec58547c80": {
+   "titulo": "d7baa0977432",
+   "visto": "2027-01-01"
+  },
+  "58f83ca80969": {
+   "titulo": "a23e83ab4b60",
+   "visto": "2027-01-01"
+  },
+  "5d9e4adcd2ee": {
+   "titulo": "4adb58aebc53",
+   "visto": "2027-01-01"
+  },
+  "5f957b5fa9e7": {
+   "titulo": "dd35947bf6d2",
+   "visto": "2027-01-01"
+  },
+  "68cf96486629": {
+   "titulo": "14ce5ae89283",
+   "visto": "2027-01-01"
+  },
+  "6a310e71b3ad": {
+   "titulo": "4d9eca5d63d4",
+   "visto": "2027-01-01"
+  },
+  "6ad467b8a8d8": {
+   "titulo": "1777e410383a",
+   "visto": "2027-01-01"
+  },
+  "6fbdb55ab348": {
+   "titulo": "2b275194ba55",
+   "visto": "2027-01-01"
+  },
+  "6ff596bc8533": {
+   "titulo": "f1f8a8f25c5f",
+   "visto": "2027-01-01"
+  },
+  "709e91c3e744": {
+   "titulo": "1e757c8939b8",
+   "visto": "2027-01-01"
+  },
+  "71fc2c59e818": {
+   "titulo": "47f63f90a15f",
+   "visto": "2027-01-01"
+  },
+  "7287d78d9982": {
+   "titulo": "f674989725b5",
+   "visto": "2027-01-01"
+  },
+  "731e40ebfc24": {
+   "titulo": "79880fde2013",
+   "visto": "2027-01-01"
+  },
+  "73e4eccb3168": {
+   "titulo": "43eeae73b4d1",
+   "visto": "2027-01-01"
+  },
+  "77ead2b7c0e0": {
+   "titulo": "31224b255ae8",
+   "visto": "2027-01-01"
+  },
+  "78f248cf3166": {
+   "titulo": "f584b6a6f17c",
+   "visto": "2027-01-01"
+  },
+  "7adc5899560f": {
+   "titulo": "51cce51d076b",
+   "visto": "2027-01-01"
+  },
+  "7d1dcacdf83b": {
+   "titulo": "b6677deb94a6",
+   "visto": "2027-01-01"
+  },
+  "7d6d44dee495": {
+   "titulo": "7a8d87cd722d",
+   "visto": "2027-01-01"
+  },
+  "7e2505dc89ad": {
+   "titulo": "273f62b74193",
+   "visto": "2027-01-01"
+  },
+  "7f62506d055a": {
+   "titulo": "056f867ffee8",
+   "visto": "2027-01-01"
+  },
+  "84d36ab8f3b6": {
+   "titulo": "13cc6424a8d5",
+   "visto": "2027-01-01"
+  },
+  "86444436f88d": {
+   "titulo": "e21b633419ac",
+   "visto": "2027-01-01"
+  },
+  "8ad3795fa3b8": {
+   "titulo": "f138c9804dbd",
+   "visto": "2027-01-01"
+  },
+  "8ade614d2de2": {
+   "titulo": "0678730ab736",
+   "visto": "2027-01-01"
+  },
+  "8b6bca8e7f90": {
+   "titulo": "8b21ebd51fae",
+   "visto": "2027-01-01"
+  },
+  "8cd401ab9c63": {
+   "titulo": "a01110255fea",
+   "visto": "2027-01-01"
+  },
+  "8dc03d7e77ae": {
+   "titulo": "61069dd870c1",
+   "visto": "2027-01-01"
+  },
+  "90c52987dce5": {
+   "titulo": "ce42cf9d4dae",
+   "visto": "2027-01-01"
+  },
+  "9254177e807b": {
+   "titulo": "bdad8b5857c8",
+   "visto": "2027-01-01"
+  },
+  "95a0b4f85f24": {
+   "titulo": "973f4aeddd97",
+   "visto": "2027-01-01"
+  },
+  "95af15ed561c": {
+   "titulo": "c59013bc3fc2",
+   "visto": "2027-01-01"
+  },
+  "96716276d116": {
+   "titulo": "563b27fe961c",
+   "visto": "2027-01-01"
+  },
+  "9a02cd7a8181": {
+   "titulo": "0ec29ed80aad",
+   "visto": "2027-01-01"
+  },
+  "9a8a9ab5ac26": {
+   "titulo": "e39de827f56c",
+   "visto": "2027-01-01"
+  },
+  "9d4f29a653bf": {
+   "titulo": "7531c30e296f",
+   "visto": "2027-01-01"
+  },
+  "a448f178b6cb": {
+   "titulo": "72359e49a680",
+   "visto": "2027-01-01"
+  },
+  "a9458af236c1": {
+   "titulo": "340d5c4c7afc",
+   "visto": "2027-01-01"
+  },
+  "aae81d07c731": {
+   "titulo": "924695c6bf28",
+   "visto": "2027-01-01"
+  },
+  "acc8d455473b": {
+   "titulo": "494ef80fc400",
+   "visto": "2027-01-01"
+  },
+  "b2346a65145c": {
+   "titulo": "d689a221f5b2",
+   "visto": "2027-01-01"
+  },
+  "b38cbe5c36e7": {
+   "titulo": "ab786e2d6ca7",
+   "visto": "2027-01-01"
+  },
+  "b4859deaf764": {
+   "titulo": "93be0ded2d4c",
+   "visto": "2027-01-01"
+  },
+  "b8a69554dfda": {
+   "titulo": "6b727926e360",
+   "visto": "2027-01-01"
+  },
+  "ba8b95e00f86": {
+   "titulo": "758672ff1794",
+   "visto": "2027-01-01"
+  },
+  "bd2f3eb00de1": {
+   "titulo": "e9f126abc9dd",
+   "visto": "2027-01-01"
+  },
+  "c0aeee7646b6": {
+   "titulo": "02ed19489a92",
+   "visto": "2027-01-01"
+  },
+  "c378464bb3fc": {
+   "titulo": "f7477d93763d",
+   "visto": "2027-01-01"
+  },
+  "c59db9f8d0af": {
+   "titulo": "3465212b359f",
+   "visto": "2027-01-01"
+  },
+  "c711d6d16735": {
+   "titulo": "ef8ce9d33ca0",
+   "visto": "2027-01-01"
+  },
+  "c7af57ef126f": {
+   "titulo": "6f56385a6c19",
+   "visto": "2027-01-01"
+  },
+  "ca274d1c72fd": {
+   "titulo": "3beb6d3c783d",
+   "visto": "2027-01-01"
+  },
+  "cffde1f5be09": {
+   "titulo": "035aba23a13d",
+   "visto": "2027-01-01"
+  },
+  "d138da05a2f6": {
+   "titulo": "5a091efb7074",
+   "visto": "2027-01-01"
+  },
+  "d428beb964c2": {
+   "titulo": "89eb581a9090",
+   "visto": "2027-01-01"
+  },
+  "d696c8cc7689": {
+   "titulo": "ae28e4d65e50",
+   "visto": "2027-01-01"
+  },
+  "d8e21aeb942e": {
+   "titulo": "9de59ca42892",
+   "visto": "2027-01-01"
+  },
+  "df2e5aea6a03": {
+   "titulo": "ecd0bf0182c9",
+   "visto": "2027-01-01"
+  },
+  "e0754def78cb": {
+   "titulo": "7ce5157d617a",
+   "visto": "2027-01-01"
+  },
+  "e1bfd5a77437": {
+   "titulo": "731e782d5668",
+   "visto": "2027-01-01"
+  },
+  "e3f66ac5fadf": {
+   "titulo": "0d1da7e8a7eb",
+   "visto": "2027-01-01"
+  },
+  "e43902e1c3e2": {
+   "titulo": "fe1c9c6c9e6e",
+   "visto": "2027-01-01"
+  },
+  "e80daad3ed26": {
+   "titulo": "6652309528a4",
+   "visto": "2027-01-01"
+  },
+  "e91608e5786a": {
+   "titulo": "9c8009f5c00d",
+   "visto": "2027-01-01"
+  },
+  "ef3ab40c0ad7": {
+   "titulo": "fa0459eed7e2",
+   "visto": "2027-01-01"
+  },
+  "f20f72ce7664": {
+   "titulo": "11a19941af75",
+   "visto": "2027-01-01"
+  },
+  "fcf905f8e479": {
+   "titulo": "c2432b5d514d",
+   "visto": "2027-01-01"
+  }
+ },
+ "falhas": {},
+ "curadoria": {
+  "bcb-2026": {
+   "id": "6e8ca628262c",
+   "orgao": "ed119f618c92",
+   "cargo": "60bb80a1a60b",
+   "edital": "75432c7f486e",
+   "banca": "4440346c4b3b",
+   "situacao": "a86afb63098b",
+   "elegivel": "691360a89c45",
+   "resumo_elegibilidade": "a9d8a3061fe1",
+   "atencao": "a61c3f68df31",
+   "remuneracao": "393a98121700",
+   "vagas_total": "5ec4cecb0cc7",
+   "jornada": "ffd19cb8b82a",
+   "lotacao": "5c78fa8c4f67",
+   "inscricao": "a9fb178c3d8d",
+   "isencao": "ff6eac92ad27",
+   "formacoes": "44eda907349c",
+   "requisitos_gerais": "48306ba752e7",
+   "etapas": "3e3d9dee5332",
+   "datas": "337e1e70740f",
+   "ter_em_maos": "26030d86ae07",
+   "fontes": "c6a0c2ac558f"
+  },
+  "receita-federal-2026": {
+   "id": "787fa57af00e",
+   "orgao": "6bdc94977f60",
+   "cargo": "5b6ad1bb7c28",
+   "edital": "ddd3da7eebbe",
+   "banca": "4440346c4b3b",
+   "situacao": "7baccf0d283d",
+   "elegivel": "691360a89c45",
+   "resumo_elegibilidade": "f9225575025d",
+   "atencao": "ee92e3f26aeb",
+   "remuneracao": "5c56ab30c213",
+   "vagas_total": "c1890a33459d",
+   "jornada": "229f8e746e35",
+   "lotacao": "f64bf4c1a002",
+   "inscricao": "1a2924787dcd",
+   "isencao": "b9cc0a2caee2",
+   "formacoes": "f644f5b331e0",
+   "requisitos_gerais": "6204c6f38a6d",
+   "etapas": "364b6cb6bd2f",
+   "datas": "72e406f219da",
+   "ter_em_maos": "8b0564a378a6",
+   "fontes": "3712bcfb7e6c"
+  },
+  "anpd-2026": {
+   "id": "ec1532299f34",
+   "orgao": "e1cf6f306268",
+   "cargo": "90eccd9e50ef",
+   "edital": "ac26ef10adcc",
+   "banca": "a7583119d3bb",
+   "situacao": "df26d5c24740",
+   "elegivel": "691360a89c45",
+   "resumo_elegibilidade": "36d50c4449b3",
+   "atencao": "2f846bdebad4",
+   "remuneracao": "ca0b2d2b16bc",
+   "vagas_total": "f0fae6424ed9",
+   "jornada": "ffd19cb8b82a",
+   "lotacao": "77b8add50071",
+   "inscricao": "2f20ed70c069",
+   "isencao": "12fd1b3f63a7",
+   "formacoes": "7d95dae93fa8",
+   "requisitos_gerais": "2080b9015819",
+   "etapas": "75ceb22ba765",
+   "datas": "ff3e4e0878fd",
+   "ter_em_maos": "f8dc1236fba4",
+   "fontes": "e61414a4d514"
+  },
+  "pge-ba-2026": {
+   "id": "aa5b8215415b",
+   "orgao": "194e6d2c4630",
+   "cargo": "272040ce54d0",
+   "edital": "af5b567adcb7",
+   "banca": "59f16b55094f",
+   "situacao": "bd29f33050af",
+   "elegivel": "691360a89c45",
+   "resumo_elegibilidade": "1f174283f824",
+   "atencao": "011cfce7c208",
+   "remuneracao": "770067fd7a8f",
+   "vagas_total": "ac592766532e",
+   "jornada": "229f8e746e35",
+   "lotacao": "91690bb10069",
+   "inscricao": "3c099bbfafbf",
+   "isencao": "c38059b81468",
+   "formacoes": "7f466b1256b1",
+   "requisitos_gerais": "8bc097e97100",
+   "etapas": "9aad55d80439",
+   "datas": "92d91dfaf340",
+   "ter_em_maos": "a2570fc0eb60",
+   "fontes": "3789e4499fd0"
+  }
+ },
+ "prazos": {
+  "bcb-2026|2027-01-04|Abrem inscrições e pedidos de isenção (16h)": "2027-01-01T12:45-03:00",
+  "pge-ba-2026|2027-01-04|Prazo de impugnação do edital (04 e 05/01)": "2027-01-01T12:45-03:00",
+  "receita-federal-2026|2027-01-05|Último dia para pedir isenção": "2027-01-01T12:45-03:00",
+  "bcb-2026|2027-01-06|Último dia para pedir isenção (18h)": "2027-01-01T12:45-03:00"
+ },
+ "datas": [
+  {
+   "data": "2027-01-04",
+   "orgao": "Banco Central do Brasil — BCB",
+   "evento": "Abrem inscrições e pedidos de isenção (16h)"
+  },
+  {
+   "data": "2027-01-04",
+   "orgao": "PGE-BA — Procuradoria-Geral do Estado da Bahia",
+   "evento": "Prazo de impugnação do edital (04 e 05/01)"
+  },
+  {
+   "data": "2027-01-05",
+   "orgao": "Receita Federal do Brasil",
+   "evento": "Último dia para pedir isenção"
+  },
+  {
+   "data": "2027-01-06",
+   "orgao": "Banco Central do Brasil — BCB",
+   "evento": "Último dia para pedir isenção (18h)"
+  },
+  {
+   "data": "2027-01-11",
+   "orgao": "PGE-BA — Procuradoria-Geral do Estado da Bahia",
+   "evento": "Abrem inscrições e pedidos de isenção"
+  },
+  {
+   "data": "2027-01-15",
+   "orgao": "PGE-BA — Procuradoria-Geral do Estado da Bahia",
+   "evento": "Fim dos pedidos de isenção"
+  },
+  {
+   "data": "2027-01-25",
+   "orgao": "ANPD — Agência Nacional de Proteção de Dados",
+   "evento": "Fim das inscrições e da isenção (18h)"
+  },
+  {
+   "data": "2027-02-01",
+   "orgao": "Receita Federal do Brasil",
+   "evento": "Resultado definitivo dos pedidos de isenção"
+  },
+  {
+   "data": "2027-02-04",
+   "orgao": "Banco Central do Brasil — BCB",
+   "evento": "Fim das inscrições (18h)"
+  },
+  {
+   "data": "2027-02-04",
+   "orgao": "Receita Federal do Brasil",
+   "evento": "Fim das inscrições (16h)"
+  },
+  {
+   "data": "2027-02-05",
+   "orgao": "Banco Central do Brasil — BCB",
+   "evento": "Último dia para pagar a taxa"
+  },
+  {
+   "data": "2027-02-05",
+   "orgao": "Receita Federal do Brasil",
+   "evento": "Último dia para pagar a taxa"
+  },
+  {
+   "data": "2027-02-19",
+   "orgao": "ANPD — Agência Nacional de Proteção de Dados",
+   "evento": "Último dia para pagar a taxa"
+  },
+  {
+   "data": "2027-02-19",
+   "orgao": "PGE-BA — Procuradoria-Geral do Estado da Bahia",
+   "evento": "Fim das inscrições (23h59)"
+  },
+  {
+   "data": "2027-02-22",
+   "orgao": "PGE-BA — Procuradoria-Geral do Estado da Bahia",
+   "evento": "Último dia para pagar a taxa"
+  },
+  {
+   "data": "2027-03-21",
+   "orgao": "Receita Federal do Brasil",
+   "evento": "Provas objetiva e discursiva, de manhã e à tarde, nas capitais (confirmar Salvador no edital)"
+  },
+  {
+   "data": "2027-04-05",
+   "orgao": "Banco Central do Brasil — BCB",
+   "evento": "Divulgação dos locais de prova (a partir desta data)"
+  },
+  {
+   "data": "2027-04-11",
+   "orgao": "Banco Central do Brasil — BCB",
+   "evento": "Provas objetiva e discursiva (data provável; nas capitais, inclusive Salvador)"
+  },
+  {
+   "data": "2027-04-18",
+   "orgao": "ANPD — Agência Nacional de Proteção de Dados",
+   "evento": "Provas objetiva e discursiva (à tarde, 5 h; nas 27 capitais, inclusive Salvador)"
+  },
+  {
+   "data": "2027-04-25",
+   "orgao": "PGE-BA — Procuradoria-Geral do Estado da Bahia",
+   "evento": "Provas (data provisória: o item 11.1 diz 25/04; o Anexo II diz 24/04 para a objetiva e 04/07 para a discursiva)"
+  }
+ ],
+ "mudancas": [
+  {
+   "id": "bcb-2026",
+   "texto": "Banco Central do Brasil — BCB: entrou na curadoria",
+   "quando": "2027-01-01T12:45-03:00"
+  },
+  {
+   "id": "receita-federal-2026",
+   "texto": "Receita Federal do Brasil: entrou na curadoria",
+   "quando": "2027-01-01T12:45-03:00"
+  },
+  {
+   "id": "anpd-2026",
+   "texto": "ANPD — Agência Nacional de Proteção de Dados: entrou na curadoria",
+   "quando": "2027-01-01T12:45-03:00"
+  },
+  {
+   "id": "pge-ba-2026",
+   "texto": "PGE-BA — Procuradoria-Geral do Estado da Bahia: entrou na curadoria",
+   "quando": "2027-01-01T12:45-03:00"
+  }
+ ]
+}

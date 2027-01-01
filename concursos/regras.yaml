@@ -1,0 +1,87 @@
+# As regras do radar. Edite à vontade: acento e maiúscula não importam, e o termo vale como palavra inteira.
+# Confira depois com: python3 concursos.py --validar
+
+concursos:
+  # basta um destes no título ou no resumo
+  incluir:
+    - nível superior
+    - qualquer área
+    - tecnologia da informação
+    - segurança da informação
+    - segurança cibernética
+    - proteção de dados
+    - Salvador
+    - Bahia
+    - BA
+    - REDA
+    - UFBA
+    - Banco Central
+    - Bacen
+    - Receita Federal
+    - ANPD
+    - PGE-BA
+  # um destes tira o item. Com "salvo", não tira se o outro termo também aparecer
+  excluir:
+    - exclusivo para bacharel em Direito
+    - OAB
+    - termo: nível fundamental
+      salvo: [nível superior, superior]
+    - termo: nível médio
+      salvo: [nível superior, superior]
+    - discursiva
+    - gabarito
+    - dicas
+    - o que estudar
+    - prova comentada
+  # procuradas no título e no resumo
+  bancas: [Cebraspe, FGV, Fundação Getulio Vargas, FCC, Fundação Carlos Chagas, Cesgranrio, Ibade, AOCP, Vunesp, IBFC, Quadrix, Idecan, Consulplan, Instituto Access, IBGP, Instituto Avalia]
+
+vagas:
+  # o que pesquisar na Gupy e na Remotar
+  buscas: [segurança da informação, cibersegurança, LGPD, privacidade, GRC, IAM, SOC, legaltech, tutor tecnologia]
+  # a vaga precisa de um destes no título. Com "com", só vale se o outro termo também estiver no título
+  alvo:
+    - segurança da informação
+    - cibersegurança
+    - segurança cibernética
+    - cybersecurity
+    - LGPD
+    - privacidade
+    - proteção de dados
+    - DPO
+    - GRC
+    - IAM
+    - identidades e acessos
+    - gestão de acessos
+    - SOC
+    - legaltech
+    - legal ops
+    - termo: tutor
+      com: [tecnologia, TI, computação, informática, cibersegurança, segurança da informação, programação, dados]
+    - termo: tutoria
+      com: [tecnologia, TI, computação, informática, cibersegurança, segurança da informação, programação, dados]
+
+  # viram D direto: híbrido ou presencial fora de Salvador, salário abaixo do mínimo e OAB obrigatória
+  salario_minimo: 2500
+  oab_obrigatoria:          # expressões regulares, sem acento e em minúsculas
+    - '\boab\b.{0,25}\b(obrigator|ativ|regular|exig)'
+    - '\b(obrigator\w+|exig\w+|necessari\w+|inscricao|registro|carteira)\b.{0,25}\boab\b'
+
+  faixa: [3000, 4500]       # salário que soma
+  pontos:
+    remoto: 3
+    salvador: 3
+    alvo: 2                 # por termo da área
+    alvo_maximo: 3
+    faixa: 2
+  bonus:
+    - {nome: nível inicial, pontos: 2, regex: '\b(junior|jr|estagio|trainee|n1|i)\b'}
+  descontos:
+    - {nome: sênior, pontos: -4, regex: '\b(senior|sr)\b'}
+    - {nome: coordenação ou chefia, pontos: -4, regex: '\b(coordena\w+|gerente|head|diretor\w*|chief|lider)\b'}
+    - {nome: especialista, pontos: -3, regex: '\b(especialista|specialist)\b'}
+    - {nome: pede 4 anos ou mais, pontos: -2, onde: texto, regex: '\b([4-9]|1\d)\+? anos\b.{0,30}\bexperiencia'}
+
+  # pontos para cada nota, da melhor para a pior. Abaixo da última é D
+  notas: {S: 9, A: 7, B: 5, C: 3}
+  nota_minima: C            # abaixo disto não aparece no radar

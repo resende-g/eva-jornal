@@ -1,0 +1,7 @@
+# Copie para privado.yaml, que fica só no seu computador, e use os ids da curadoria.
+nota_do_dia: Um recado para aparecer no topo da versão local.
+inscricoes:
+  exemplo-2027:
+    cargo: O cargo escolhido
+    registrado_em: 2027-01-01
+    obs: O que falta fazer, como pagar a taxa.

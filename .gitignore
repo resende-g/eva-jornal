@@ -1,2 +1,6 @@
 __pycache__/
 *.tmp.md
+concursos/privado.yaml
+concursos/_local/
+concursos/.cache/
+_site/
