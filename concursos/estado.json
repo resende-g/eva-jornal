@@ -80,6 +80,10 @@
    "titulo": "fbfdfbc359eb",
    "visto": "2027-01-01"
   },
+  "2b2a138561f9": {
+   "titulo": "23f81c74cd68",
+   "visto": "2027-01-02"
+  },
   "2bc4ac244e0b": {
    "titulo": "282f20eded34",
    "visto": "2027-01-01"
@@ -272,6 +276,10 @@
    "titulo": "e39de827f56c",
    "visto": "2027-01-01"
   },
+  "9d40e42edf65": {
+   "titulo": "308578745f8a",
+   "visto": "2027-01-02"
+  },
   "9d4f29a653bf": {
    "titulo": "7531c30e296f",
    "visto": "2027-01-01"
@@ -405,6 +413,10 @@
   "Querido Diário, Salvador": {
    "desde": "2027-01-01T15:23-03:00",
    "erro": "TimeoutError: The read operation timed out"
+  },
+  "Remotar": {
+   "desde": "2027-01-02T12:45-03:00",
+   "erro": "URLError: <urlopen error _ssl.c:1018: The handshake operation timed out>"
   }
  },
  "curadoria": {

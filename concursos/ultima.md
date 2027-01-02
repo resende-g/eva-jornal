@@ -1,6 +1,6 @@
 ---
 tipo: concursos
-data: 2027-01-01
+data: 2027-01-02
 feito: por feeds e regras, sem IA
 ---
 # Concursos e vagas
@@ -18,6 +18,8 @@ feito: por feeds e regras, sem IA
 
 ## Concursos: novidades não conferidas
 
+- **Concurso CAIXA 2027: novo edital para nível médio em estudos.** Estratégia Concursos, publicado em 02/01/2027. Palavras: nível superior. ([Estratégia Concursos](https://concursos.estrategia.com/portal/concurso-caixa/))
+- **Simulado Especial para o Concurso EPPGG BA 2027!** Estratégia Concursos, publicado em 02/01/2027. Palavras: BA. ([Estratégia Concursos](https://concursos.estrategia.com/portal/simulado-final-concurso-eppgg-ba-2027/))
 - **Câmara de Simões Filho - BA abre concurso com salários de até R$ 3.844,79.** PCI Concursos, Bahia, visto em 01/01/2027. Palavras: nível superior, BA. Salário: até R$ 3.844,79; vagas: 3; inscrições: até 14/01/2027 (extraído automaticamente, conferir). ([PCI Concursos, Bahia](https://www.pciconcursos.com.br/noticias/camara-de-simoes-filho-ba-abre-concurso-com-salarios-de-ate-3844))
 - **UESC - BA abre processos seletivos com 6 vagas para professor bolsista.** PCI Concursos, Bahia, visto em 01/01/2027. Palavras: nível superior, BA. Salário: até R$ 3.600,00; vagas: 6; inscrições: 04 a 15/01/2027 (extraído automaticamente, conferir). ([PCI Concursos, Bahia](https://www.pciconcursos.com.br/noticias/uesc-ba-abre-processos-seletivos-com-6-vagas-para-professor-bolsista))
 - **PGE - BA abre concurso público com 115 vagas de níveis médio e superior.** PCI Concursos, Bahia, visto em 01/01/2027. Palavras: nível superior, BA. Salário: até R$ 5.534,14; vagas: 115; inscrições: 11/01 a 19/02/2027 (extraído automaticamente, conferir). ([PCI Concursos, Bahia](https://www.pciconcursos.com.br/noticias/pge-ba-abre-concurso-publico-com-115-vagas-de-niveis-medio-e-superior))
@@ -31,9 +33,7 @@ feito: por feeds e regras, sem IA
 - **Prefeitura de Tanquinho - BA abre concurso público com vagas para Guarda Civil Municipal.** PCI Concursos, Bahia, visto em 01/01/2027. Palavras: BA. Salário: até R$ 1.669,63; vagas: 15; inscrições: até 04/02/2027 (extraído automaticamente, conferir). ([PCI Concursos, Bahia](https://www.pciconcursos.com.br/noticias/prefeitura-de-tanquinho-ba-abre-concurso-publico-com-vagas-para-guarda-civil-municipal))
 - **Prefeitura de Riachão das Neves - BA abre seleção para 9 vagas e cadastro de reserva.** PCI Concursos, Bahia, visto em 01/01/2027. Palavras: BA. Salário: até R$ 3.242,00; vagas: 9; inscrições: até 10/01/2027 (extraído automaticamente, conferir). ([PCI Concursos, Bahia](https://www.pciconcursos.com.br/noticias/prefeitura-de-riachao-das-neves-ba-abre-selecao-para-9-vagas-e-cadastro-de-reserva))
 - **IFMT - MT retifica processo seletivo e amplia oferta para 25 vagas de professores substitutos.** PCI Concursos, nacional, visto em 01/01/2027. Palavras: nível superior. Salário: até R$ 8.340,33; vagas: 25; inscrições: 04 a 18/01/2027 (extraído automaticamente, conferir). ([PCI Concursos, nacional](https://www.pciconcursos.com.br/noticias/ifmt-mt-retifica-processo-seletivo-e-amplia-oferta-para-25-vagas-de-professores-substitutos))
-- **IF Baiano - BA abre seleção para bolsistas em curso de Apoio Escolar e Educação Inclusiva.** PCI Concursos, Bahia, visto em 01/01/2027. Palavras: nível superior, BA. Salário: até R$ 50,00; inscrições: até 15/01/2027 (extraído automaticamente, conferir). ([PCI Concursos, Bahia](https://www.pciconcursos.com.br/noticias/if-baiano-ba-abre-selecao-para-bolsistas-em-curso-de-apoio-escolar-e-educacao-inclusiva))
-- **PGE - BA abre concurso público com 20 vagas para Procurador do Estado.** PCI Concursos, Bahia, visto em 01/01/2027. Palavras: nível superior, BA. Salário: até R$ 11.256,87; vagas: 20; inscrições: 11/01 a 19/02/2027 (extraído automaticamente, conferir). ([PCI Concursos, Bahia](https://www.pciconcursos.com.br/noticias/pge-ba-abre-concurso-publico-com-20-vagas-para-procurador-do-estado))
-- E mais 61 na página.
+- E mais 63 na página.
 
 ## Vagas: novidades não conferidas
 
@@ -64,5 +64,6 @@ feito: por feeds e regras, sem IA
 ## Fontes com problema
 
 - Querido Diário, Salvador, desde 01/01/2027: TimeoutError: The read operation timed out
+- Remotar, desde 02/01/2027: URLError:
 
 <!-- fim -->

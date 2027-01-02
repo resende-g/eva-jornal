@@ -5,10 +5,31 @@
   <id>https://resende-g.github.io/eva-jornal/concursos/</id>
   <link rel="self" type="application/atom+xml" href="https://resende-g.github.io/eva-jornal/concursos/feed.xml" />
   <link rel="alternate" type="text/html" href="https://resende-g.github.io/eva-jornal/concursos/" />
-  <updated>2027-01-01T22:34:00-03:00</updated>
+  <updated>2027-01-02T12:45:00-03:00</updated>
   <author>
     <name>Painel de concursos</name>
   </author>
+  <entry>
+    <title>Concurso: Simulado Especial para o Concurso EPPGG BA 2027!</title>
+    <id>tag:resende-g.github.io,2027:concursos/item/9d40e42edf65</id>
+    <link rel="alternate" href="https://concursos.estrategia.com/portal/simulado-final-concurso-eppgg-ba-2027/" />
+    <updated>2027-01-02T12:45:00-03:00</updated>
+    <summary>Não conferido. Estratégia Concursos, publicado em 02/01/2027. Palavras: BA.</summary>
+  </entry>
+  <entry>
+    <title>Concurso: Concurso CAIXA 2027: novo edital para nível médio em estudos</title>
+    <id>tag:resende-g.github.io,2027:concursos/item/2b2a138561f9</id>
+    <link rel="alternate" href="https://concursos.estrategia.com/portal/concurso-caixa/" />
+    <updated>2027-01-02T12:45:00-03:00</updated>
+    <summary>Não conferido. Estratégia Concursos, publicado em 02/01/2027. Palavras: nível superior.</summary>
+  </entry>
+  <entry>
+    <title>Fonte com problema: Remotar</title>
+    <id>tag:resende-g.github.io,2027:concursos/falha/ebad0c2368a2</id>
+    <link rel="alternate" href="https://resende-g.github.io/eva-jornal/concursos/" />
+    <updated>2027-01-02T12:45:00-03:00</updated>
+    <summary>URLError: &lt;urlopen error _ssl.c:1018: The handshake operation timed out&gt;</summary>
+  </entry>
   <entry>
     <title>Concurso: Prefeitura de Jequié BA abre processo seletivo com 19 vagas</title>
     <id>tag:resende-g.github.io,2027:concursos/item/3a96125cb502</id>
@@ -687,26 +708,5 @@
     <link rel="alternate" href="https://www.pciconcursos.com.br/noticias/pge-ba-abre-concurso-publico-com-115-vagas-de-niveis-medio-e-superior" />
     <updated>2027-01-01T12:45:00-03:00</updated>
     <summary>Não conferido. PCI Concursos, Bahia, visto em 01/01/2027. Palavras: nível superior, BA. Salário: até R$ 5.534,14; vagas: 115; inscrições: 11/01 a 19/02/2027 (extraído automaticamente, conferir).</summary>
-  </entry>
-  <entry>
-    <title>Concurso: Concurso UESC 2027: Inaz do Pará é a banca, edital em breve!</title>
-    <id>tag:resende-g.github.io,2027:concursos/item/1abe6f202dad</id>
-    <link rel="alternate" href="https://blog.grancursosonline.com.br/concurso-uesc-ba/" />
-    <updated>2027-01-01T12:45:00-03:00</updated>
-    <summary>Não conferido. Gran Cursos, Bahia, publicado em 11/12/2026. Palavras: BA.</summary>
-  </entry>
-  <entry>
-    <title>Concurso: Concurso CREF BA: edital publicado! Confira os detalhes</title>
-    <id>tag:resende-g.github.io,2027:concursos/item/19201799281a</id>
-    <link rel="alternate" href="https://blog.grancursosonline.com.br/concurso-cref-ba/" />
-    <updated>2027-01-01T12:45:00-03:00</updated>
-    <summary>Não conferido. Gran Cursos, Bahia, publicado em 23/12/2026. Palavras: Bahia, BA.</summary>
-  </entry>
-  <entry>
-    <title>Vaga C: Analista de Seguranca da Informacao I</title>
-    <id>tag:resende-g.github.io,2027:concursos/item/144abef69c4f</id>
-    <link rel="alternate" href="https://vagas.comunidadevibecoders.com.br/vagas/junior/dm5b9.md" />
-    <updated>2027-01-01T12:45:00-03:00</updated>
-    <summary>Não conferido. Comunidade Vibe Coders, publicado em 25/12/2026. Classificação automática C (presencial sem cidade informada; +2 área-alvo: segurança da informação; +2 nível inicial). Edc engenharia. presencial.</summary>
   </entry>
 </feed>
