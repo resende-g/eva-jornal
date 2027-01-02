@@ -5,10 +5,17 @@
   <id>https://resende-g.github.io/eva-jornal/concursos/</id>
   <link rel="self" type="application/atom+xml" href="https://resende-g.github.io/eva-jornal/concursos/feed.xml" />
   <link rel="alternate" type="text/html" href="https://resende-g.github.io/eva-jornal/concursos/" />
-  <updated>2027-01-01T15:23:00-03:00</updated>
+  <updated>2027-01-01T22:34:00-03:00</updated>
   <author>
     <name>Painel de concursos</name>
   </author>
+  <entry>
+    <title>Concurso: Prefeitura de Jequié BA abre processo seletivo com 19 vagas</title>
+    <id>tag:resende-g.github.io,2027:concursos/item/3a96125cb502</id>
+    <link rel="alternate" href="https://folha.qconcursos.com/n/prefeitura-de-jequie-ba-abre-processo-seletivo-com-19-vagas" />
+    <updated>2027-01-01T22:34:00-03:00</updated>
+    <summary>Não conferido. Qconcursos Folha Dirigida, publicado em 01/01/2027. Palavras: BA. vagas: 19 (extraído automaticamente, conferir).</summary>
+  </entry>
   <entry>
     <title>Fonte com problema: Querido Diário, Salvador</title>
     <id>tag:resende-g.github.io,2027:concursos/falha/c53805d100bd</id>
@@ -701,12 +708,5 @@
     <link rel="alternate" href="https://vagas.comunidadevibecoders.com.br/vagas/junior/dm5b9.md" />
     <updated>2027-01-01T12:45:00-03:00</updated>
     <summary>Não conferido. Comunidade Vibe Coders, publicado em 25/12/2026. Classificação automática C (presencial sem cidade informada; +2 área-alvo: segurança da informação; +2 nível inicial). Edc engenharia. presencial.</summary>
-  </entry>
-  <entry>
-    <title>Concurso: Concurso Sefaz BA: Cesgranrio é contratada; edital iminente</title>
-    <id>tag:resende-g.github.io,2027:concursos/item/1034b7699630</id>
-    <link rel="alternate" href="https://blog.grancursosonline.com.br/concurso-sefaz-ba-banca-contratada-2026/" />
-    <updated>2027-01-01T12:45:00-03:00</updated>
-    <summary>Não conferido. Gran Cursos, Bahia, publicado em 12/12/2026. Palavras: Bahia, BA. vagas: 187; banca: Cesgranrio (extraído automaticamente, conferir).</summary>
   </entry>
 </feed>
